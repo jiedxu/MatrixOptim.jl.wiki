@@ -2,6 +2,7 @@
 
 # 1,  Introduction
 
+Every optimization problem can be written in matrix form. For some problems, it may seems trivial, but it's coherent and easy to understand. Secondly, when it comes to specific solving algorithms, it's more general in matrix form. Thirdly, the abstraction algorithm for problem modeling helps a lot in understanding.
 
 # 2,  Stochastic Optimization
 
