@@ -7,7 +7,7 @@ According to wikipedia:
 
 ## 1. Generic Benders Decomposition for Mixed Integer Linear Programming
 
-![Standard MILP](https://github.com/edxu96/MatrixOptim/tree/master/images/standard_milp.png)
+![Standard MILP](https://github.com/edxu96/MatrixOptim.jl/blob/master/images/2.png)
 
 ```Julia
 Bender.milp(n_x, n_y, vec_min_y, vec_max_y, vec_c, vec_f,
@@ -16,7 +16,7 @@ Bender.milp(n_x, n_y, vec_min_y, vec_max_y, vec_c, vec_f,
 
 ## 2. L-Shaped Benders Decomposition for Stochastic Programming without Integer Variables in Second Stage
 
-![Stochastic Programming without Integer Variables in Second Stage](https://github.com/edxu96/MatrixOptim/tree/master/images/l-shaped.png)
+![Stochastic Programming without Integer Variables in Second Stage](https://github.com/edxu96/MatrixOptim.jl/blob/master/images/1.png)
 
 ```Julia
 Bender.lshaped(n_x, n_y, vec_min_y, vec_max_y, vec_f,
